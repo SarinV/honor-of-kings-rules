@@ -3,7 +3,7 @@
     "HonorOfKings": 2,
     "HonorOfKings-Extended": 7
   },
-  "last_successful_check_utc": "2026-12-03T21:38:36Z",
+  "last_successful_check_utc": "2026-12-04T11:07:37Z",
   "meaning": "All sources fetched and validated. This is not a new-rule timestamp or a gameplay test.",
   "schema_version": 1,
   "sources": [
@@ -20,7 +20,7 @@
       "repository": "fmz200/wool_scripts",
       "repository_pushed_at": "2026-12-03T07:01:20Z",
       "sha256": "f3b6f3329b9293a88fc67318c9c82a0212707483e4c703ba3c3b1da80a7a2329",
-      "stars_at_check": 6089,
+      "stars_at_check": 6091,
       "url": "https://github.com/fmz200/wool_scripts/blob/f6f86ba16216a1c0b58511e4ac52929076ccb90a/Loon/rule/HonorOfKings.list"
     },
     {
@@ -34,9 +34,9 @@
       "raw_url": "https://raw.githubusercontent.com/v2fly/domain-list-community/dbc72aba07463d0fa61f5767079969983d7cd80f/data/tencent-games",
       "ref": "master",
       "repository": "v2fly/domain-list-community",
-      "repository_pushed_at": "2026-12-03T12:26:34Z",
+      "repository_pushed_at": "2026-12-04T04:44:16Z",
       "sha256": "1746bfda9fd96e002af8611418193d086cd0890112953aeff599b2179a171f95",
-      "stars_at_check": 10079,
+      "stars_at_check": 10082,
       "url": "https://github.com/v2fly/domain-list-community/blob/dbc72aba07463d0fa61f5767079969983d7cd80f/data/tencent-games"
     }
   ]
