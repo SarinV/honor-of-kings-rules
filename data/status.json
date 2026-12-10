@@ -3,41 +3,41 @@
     "HonorOfKings": 2,
     "HonorOfKings-Extended": 7
   },
-  "last_successful_check_utc": "2026-12-09T06:53:03Z",
+  "last_successful_check_utc": "2026-12-10T10:32:48Z",
   "meaning": "All sources fetched and validated. This is not a new-rule timestamp or a gameplay test.",
   "schema_version": 1,
   "sources": [
     {
-      "commit": "5c96eaa2eddbef991c9bbd4fa45224d870a29a98",
+      "commit": "3e778e676b8850862f4dd6501f0931e2ab3dc5b5",
       "file_commit": "d5ec22bca20b3fcfb79826c9e1d0a78d563e12ab",
       "file_updated_at": "2026-04-21T08:42:49Z",
       "id": "fmz200-hok",
       "license": "GPL-3.0",
       "license_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
       "path": "Loon/rule/HonorOfKings.list",
-      "raw_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/5c96eaa2eddbef991c9bbd4fa45224d870a29a98/Loon/rule/HonorOfKings.list",
+      "raw_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/3e778e676b8850862f4dd6501f0931e2ab3dc5b5/Loon/rule/HonorOfKings.list",
       "ref": "main",
       "repository": "fmz200/wool_scripts",
-      "repository_pushed_at": "2026-12-08T23:39:48Z",
+      "repository_pushed_at": "2026-12-09T14:06:09Z",
       "sha256": "f3b6f3329b9293a88fc67318c9c82a0212707483e4c703ba3c3b1da80a7a2329",
-      "stars_at_check": 6107,
-      "url": "https://github.com/fmz200/wool_scripts/blob/5c96eaa2eddbef991c9bbd4fa45224d870a29a98/Loon/rule/HonorOfKings.list"
+      "stars_at_check": 6112,
+      "url": "https://github.com/fmz200/wool_scripts/blob/3e778e676b8850862f4dd6501f0931e2ab3dc5b5/Loon/rule/HonorOfKings.list"
     },
     {
-      "commit": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+      "commit": "af726614e140010acaafbc8f2c26899ba048de1e",
       "file_commit": "4af75ecfbd62c077f9f3ae68b0ae21b89fda1c60",
       "file_updated_at": "2026-11-06T07:00:24Z",
       "id": "v2fly-tencent-games",
       "license": "MIT",
       "license_sha256": "b9d84a22870d3f21c91a4c6e410c9cc51d00902f5233ad0c84011479244bf7d2",
       "path": "data/tencent-games",
-      "raw_url": "https://raw.githubusercontent.com/v2fly/domain-list-community/9841dd80a8f23c0281e7c8f1d568037694b3b40c/data/tencent-games",
+      "raw_url": "https://raw.githubusercontent.com/v2fly/domain-list-community/af726614e140010acaafbc8f2c26899ba048de1e/data/tencent-games",
       "ref": "master",
       "repository": "v2fly/domain-list-community",
-      "repository_pushed_at": "2026-12-08T07:08:34Z",
+      "repository_pushed_at": "2026-12-10T04:01:00Z",
       "sha256": "1746bfda9fd96e002af8611418193d086cd0890112953aeff599b2179a171f95",
-      "stars_at_check": 10112,
-      "url": "https://github.com/v2fly/domain-list-community/blob/9841dd80a8f23c0281e7c8f1d568037694b3b40c/data/tencent-games"
+      "stars_at_check": 10125,
+      "url": "https://github.com/v2fly/domain-list-community/blob/af726614e140010acaafbc8f2c26899ba048de1e/data/tencent-games"
     }
   ]
 }
