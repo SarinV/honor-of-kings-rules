@@ -3,25 +3,25 @@
     "HonorOfKings": 2,
     "HonorOfKings-Extended": 7
   },
-  "last_successful_check_utc": "2026-12-12T11:53:42Z",
+  "last_successful_check_utc": "2026-12-13T09:42:37Z",
   "meaning": "All sources fetched and validated. This is not a new-rule timestamp or a gameplay test.",
   "schema_version": 1,
   "sources": [
     {
-      "commit": "3e778e676b8850862f4dd6501f0931e2ab3dc5b5",
+      "commit": "ba0c19e22f5217f010d1e75f15ba74b95970f8ed",
       "file_commit": "d5ec22bca20b3fcfb79826c9e1d0a78d563e12ab",
       "file_updated_at": "2026-04-21T08:42:49Z",
       "id": "fmz200-hok",
       "license": "GPL-3.0",
       "license_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
       "path": "Loon/rule/HonorOfKings.list",
-      "raw_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/3e778e676b8850862f4dd6501f0931e2ab3dc5b5/Loon/rule/HonorOfKings.list",
+      "raw_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/ba0c19e22f5217f010d1e75f15ba74b95970f8ed/Loon/rule/HonorOfKings.list",
       "ref": "main",
       "repository": "fmz200/wool_scripts",
-      "repository_pushed_at": "2026-12-09T14:06:09Z",
+      "repository_pushed_at": "2026-12-12T15:41:43Z",
       "sha256": "f3b6f3329b9293a88fc67318c9c82a0212707483e4c703ba3c3b1da80a7a2329",
-      "stars_at_check": 6118,
-      "url": "https://github.com/fmz200/wool_scripts/blob/3e778e676b8850862f4dd6501f0931e2ab3dc5b5/Loon/rule/HonorOfKings.list"
+      "stars_at_check": 6126,
+      "url": "https://github.com/fmz200/wool_scripts/blob/ba0c19e22f5217f010d1e75f15ba74b95970f8ed/Loon/rule/HonorOfKings.list"
     },
     {
       "commit": "51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c",
@@ -36,7 +36,7 @@
       "repository": "v2fly/domain-list-community",
       "repository_pushed_at": "2026-12-12T08:35:46Z",
       "sha256": "1746bfda9fd96e002af8611418193d086cd0890112953aeff599b2179a171f95",
-      "stars_at_check": 10131,
+      "stars_at_check": 10136,
       "url": "https://github.com/v2fly/domain-list-community/blob/51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c/data/tencent-games"
     }
   ]
