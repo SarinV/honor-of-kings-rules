@@ -3,7 +3,7 @@
     "HonorOfKings": 2,
     "HonorOfKings-Extended": 7
   },
-  "last_successful_check_utc": "2026-12-19T01:27:03Z",
+  "last_successful_check_utc": "2026-12-20T01:12:51Z",
   "meaning": "All sources fetched and validated. This is not a new-rule timestamp or a gameplay test.",
   "schema_version": 1,
   "sources": [
@@ -20,24 +20,24 @@
       "repository": "fmz200/wool_scripts",
       "repository_pushed_at": "2026-12-18T10:04:25Z",
       "sha256": "f3b6f3329b9293a88fc67318c9c82a0212707483e4c703ba3c3b1da80a7a2329",
-      "stars_at_check": 6230,
+      "stars_at_check": 6237,
       "url": "https://github.com/fmz200/wool_scripts/blob/cecfa51b91338d127bd7d768be30ccaed5864a8d/Loon/rule/HonorOfKings.list"
     },
     {
-      "commit": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+      "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
       "file_commit": "4af75ecfbd62c077f9f3ae68b0ae21b89fda1c60",
       "file_updated_at": "2026-11-06T07:00:24Z",
       "id": "v2fly-tencent-games",
       "license": "MIT",
       "license_sha256": "b9d84a22870d3f21c91a4c6e410c9cc51d00902f5233ad0c84011479244bf7d2",
       "path": "data/tencent-games",
-      "raw_url": "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/tencent-games",
+      "raw_url": "https://raw.githubusercontent.com/v2fly/domain-list-community/eed93f0164d3309ec4e987dbac484223820e1b14/data/tencent-games",
       "ref": "master",
       "repository": "v2fly/domain-list-community",
-      "repository_pushed_at": "2026-12-17T20:50:04Z",
+      "repository_pushed_at": "2026-12-19T05:39:38Z",
       "sha256": "1746bfda9fd96e002af8611418193d086cd0890112953aeff599b2179a171f95",
-      "stars_at_check": 10171,
-      "url": "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/tencent-games"
+      "stars_at_check": 10178,
+      "url": "https://github.com/v2fly/domain-list-community/blob/eed93f0164d3309ec4e987dbac484223820e1b14/data/tencent-games"
     }
   ]
 }
